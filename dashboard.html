@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tareas | Task Manager</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+  <div class="container">
+    <h2>Mis Tareas</h2>
+
+    <!-- Formulario para crear tareas -->
+    <div class="card">
+      <input id="taskTitle" type="text" placeholder="Título">
+      <textarea id="taskDesc" placeholder="Descripción"></textarea>
+      <button class="primary-btn"onclick="createTask()">Crear tarea</button>
+    </div>
+
+    <h3>Listado</h3>
+<table class="task-table">
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>Título</th>
+      <th>Descripción</th>
+      <th>Estado</th>
+      <th>Acciones</th>
+    </tr>
+  </thead>
+  <tbody id="taskList">
+    <!-- Aquí van las filas dinámicas -->
+  </tbody>
+</table>
+
+  </div>
+
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
+
